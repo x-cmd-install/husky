@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 35,413 · **Forks**: 1,107 · **Open issues**: 1,114 · **Contributors**: 132
+- **Stars**: 35,418 · **Forks**: 1,107 · **Open issues**: 1,100 · **Contributors**: 132
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 263 · **Open PRs**: 30 · **Closed issues**: 1033 · **Open issues**: 81 · **Commits**: 1001
+- **Releases**: 80 · **Merged PRs**: 263 · **Open PRs**: 30 · **Closed issues**: 1019 · **Open issues**: 81 · **Commits**: 1001
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 0 | 0 | 5 | 1 | 1 | 0 |
-| 360d | 2025-12-14 | 0 | 0 | 7 | 1 | 4 | 6 |
-| last720d | 2024-12-19 | 0 | 1 | 15 | 24 | 39 | 7 |
+| 30d | 2026-11-10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 0 | 0 | 5 | 1 | 1 | 0 |
+| 360d | 2025-12-15 | 0 | 0 | 7 | 1 | 4 | 6 |
+| last720d | 2024-12-20 | 0 | 1 | 15 | 9 | 39 | 7 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for husky lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:03:37Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:42:22Z._
