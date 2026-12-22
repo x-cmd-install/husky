@@ -24,16 +24,6 @@ x install husky
 | JavaScript | 79 | 2 | 10 | 3 |
 | TypeScript | 1 | 0 | 0 | 1 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **4.7 / 10**
-
-评分最低的几项:
-
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/typicode/husky>
@@ -47,22 +37,22 @@ x install husky
 
 ## 流行度
 
-- **Star**: 35,421 · **Fork**: 1,108 · **开放 issue**: 1,100 · **贡献者**: 132
+- **Star**: 35,422 · **Fork**: 1,110 · **开放 issue**: 1,100 · **贡献者**: 132
 
 ## 累计统计
 
-- **发布数**: 80 · **已合并 PR**: 263 · **开放 PR**: 32 · **已关闭 issue**: 1019 · **开放 issue**: 81 · **提交数**: 1001
+- **发布数**: 80 · **已合并 PR**: 263 · **开放 PR**: 33 · **已关闭 issue**: 1019 · **开放 issue**: 81 · **提交数**: 1001
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 4 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 0 | 0 | 7 | 1 | 1 | 0 |
-| 360d | 2025-12-26 | 0 | 0 | 9 | 1 | 3 | 6 |
-| last720d | 2024-12-31 | 0 | 1 | 17 | 9 | 38 | 7 |
+| 30d | 2026-11-22 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 5 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 0 | 0 | 6 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 0 | 0 | 8 | 0 | 1 | 0 |
+| 360d | 2025-12-27 | 0 | 0 | 10 | 1 | 3 | 6 |
+| last720d | 2025-01-01 | 0 | 1 | 18 | 9 | 38 | 7 |
 
 ## 改进这些数据
 
@@ -73,4 +63,4 @@ husky 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:17:19Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:36:42Z._
