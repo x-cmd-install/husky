@@ -24,16 +24,6 @@ Total: **3,864** lines of code across **24** files in the top 5 languages.
 | JavaScript | 79 | 2 | 10 | 3 |
 | TypeScript | 1 | 0 | 0 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.7 / 10**
-
-Lowest-scoring checks:
-
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/typicode/husky>
@@ -51,18 +41,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 263 · **Open PRs**: 33 · **Closed issues**: 1019 · **Open issues**: 81 · **Commits**: 1001
+- **Releases**: 80 · **Merged PRs**: 263 · **Open PRs**: 32 · **Closed issues**: 1019 · **Open issues**: 81 · **Commits**: 1001
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 4 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 6 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 8 | 0 | 1 | 0 |
-| 360d | 2025-12-29 | 0 | 0 | 10 | 1 | 3 | 6 |
-| last720d | 2025-01-03 | 0 | 1 | 18 | 9 | 38 | 7 |
+| 30d | 2026-11-25 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 5 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 0 | 0 | 7 | 0 | 1 | 0 |
+| 360d | 2025-12-30 | 0 | 0 | 9 | 1 | 3 | 6 |
+| last720d | 2025-01-04 | 0 | 1 | 17 | 9 | 38 | 7 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for husky lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:53:16Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:44:26Z._
