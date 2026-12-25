@@ -1,0 +1,126 @@
+about:
+  description: "Git hooks made easy 🐶 woof!"
+  license: MIT
+  homepage: https://typicode.github.io/husky
+  head: 3f0023d
+  archived: false
+  latestVersion: "v9.1.7"
+  latestRelease: "v9.1.7"
+  latestPrerelease: "v5.0.0-alpha.5"
+  collectedAt: 2026-12-25T05:44:05Z
+timeline:
+  created: 2014-06-23
+  lastCommit: 2026-03-19
+  lastVersion: 2024-11-18
+  lastRelease: 2024-11-18
+  lastPrerelease: 2020-09-22
+popularity:
+  star: 35424
+  watcher: 153
+  fork: 1110
+  release: 80
+  contributor: 132
+  pullRequest: 478
+  issue: 1100
+language:
+  JavaScript: 6395
+  Shell: 551
+totalBytes: 6946
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 0
+    mergedPR: 0
+    openPR: 2
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-10-26
+    release: 0
+    mergedPR: 0
+    openPR: 3
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-26
+    release: 0
+    mergedPR: 0
+    openPR: 5
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-06-28
+    release: 0
+    mergedPR: 0
+    openPR: 7
+    closedIssue: 0
+    openIssue: 1
+    commit: 0
+  last360d:
+    since: 2025-12-30
+    release: 0
+    mergedPR: 0
+    openPR: 9
+    closedIssue: 1
+    openIssue: 3
+    commit: 6
+  last720d:
+    since: 2025-01-04
+    release: 0
+    mergedPR: 1
+    openPR: 17
+    closedIssue: 9
+    openIssue: 38
+    commit: 7
+total:
+  release: 80
+  mergedPR: 263
+  openPR: 32
+  closedIssue: 1019
+  openIssue: 81
+  commit: 1001
+---
+path: /home/runner/.x-repo/github.com/typicode/husky
+collectedAt: 2026-12-25T05:44:06Z
+loc:
+  Json:
+    code: 2971
+    comments: 0
+    blanks: 0
+    files: 4
+  Svg:
+    code: 631
+    comments: 1
+    blanks: 0
+    files: 1
+  Sh:
+    code: 182
+    comments: 45
+    blanks: 48
+    files: 15
+  JavaScript:
+    code: 79
+    comments: 2
+    blanks: 10
+    files: 3
+  TypeScript:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1252
+    blanks: 669
+    files: 21
+total:
+  code: 4268
+  comments: 1407
+  blanks: 747
+  files: 45
+---
+
+---
