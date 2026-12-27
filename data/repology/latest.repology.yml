@@ -1,3 +1,36 @@
+- repo: nix_stable_24_11
+  srcname: husky
+  visiblename: husky
+  version: 8.0.3
+  origversion: null
+  status: outdated
+  summary: "Git hooks made easy \U0001F436 woof!"
+  maintainers:
+    - 7rat13@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: husky
+  visiblename: husky
+  version: 8.0.3
+  origversion: null
+  status: outdated
+  summary: "Git hooks made easy \U0001F436 woof!"
+  maintainers:
+    - 7rat13@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: husky
+  visiblename: husky
+  version: 8.0.3
+  origversion: null
+  status: outdated
+  summary: Git hooks made easy
+  maintainers:
+    - 7rat13@gmail.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: husky
   binname: husky
@@ -45,39 +78,6 @@
     - 7rat13@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_24_11
-  srcname: husky
-  visiblename: husky
-  version: 8.0.3
-  origversion: null
-  status: outdated
-  summary: "Git hooks made easy \U0001F436 woof!"
-  maintainers:
-    - 7rat13@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: husky
-  visiblename: husky
-  version: 8.0.3
-  origversion: null
-  status: outdated
-  summary: "Git hooks made easy \U0001F436 woof!"
-  maintainers:
-    - 7rat13@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: husky
-  visiblename: husky
-  version: 8.0.3
-  origversion: null
-  status: outdated
-  summary: Git hooks made easy
-  maintainers:
-    - 7rat13@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: husky
   visiblename: husky
@@ -114,3 +114,27 @@
     - florian.richer@protonmail.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: husky
+  binname: husky
+  visiblename: husky
+  version: 9.1.7
+  origversion: 9.1.7-1
+  status: newest
+  summary: "Git hooks made easy \U0001F436 woof!"
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: husky-git
+  binname: husky-git
+  visiblename: husky-git
+  version: r3415.11ae243e
+  origversion: r3415.11ae243e-1
+  status: rolling
+  summary: 'Husky Fido Tosser hpt: Complete bundle'
+  maintainers:
+    - el_aur@aur
+  licenses:
+    - GPL
